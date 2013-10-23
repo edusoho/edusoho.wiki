@@ -1,4 +1,4 @@
-EduSoho是杭州阔知网络科技有限公司研发的开源在线教育产品。 [遵循开源协议](http://www.edusoho.com/service/5)
+EduSoho是杭州阔知网络科技有限公司研发的开源在线教育产品。 [开源协议](http://www.edusoho.com/service/5)
 
 更多关于EduSoho产品的信息请访问 [http://www.edusoho.com](http://www.edusoho.com)
 
